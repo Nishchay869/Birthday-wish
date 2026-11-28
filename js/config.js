@@ -2,7 +2,7 @@
    ✏️  EDIT EVERYTHING PERSONAL HERE — no other file needs changes
    ============================================================ */
 window.BIRTHDAY = {
-  recipient: "Ananya",
+  recipient: "Ananya Akka",
   age: 20,
   sender: "Shrikrutha",
   senderInitial: "S", // shown on the envelope's wax seal
@@ -25,7 +25,7 @@ window.BIRTHDAY = {
 
   // Stage 7 — the letter. Each string in `body` is a paragraph.
   letter: {
-    greeting: "Dear Ananya,",
+    greeting: "Dear Ananya Akka,",
     body: [
       "I was going to write something short and cute, but honestly there's too much I actually want to say — so bear with me.",
       "Happy 20th! I keep thinking about how lucky I am that, out of everyone in the world, I ended up with you as my person — the one I run to with good news, bad news, and every tiny useless thought in between.",
